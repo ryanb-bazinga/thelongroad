@@ -1,0 +1,8 @@
+<header class="site-header">
+  <a href="{{ "/" | relative_url }}" class="site-brand">{{ site.title }}</a>
+  <nav class="site-nav">
+    <a href="{{ "/about/" | relative_url }}"{% if page.url == "/about/" %} class="here"{% endif %}>About</a>
+    <a href="{{ "/uses/" | relative_url }}"{% if page.url == "/uses/" %} class="here"{% endif %}>Uses</a>
+    <a href="{{ "/pictures/" | relative_url }}"{% if page.url == "/pictures/" %} class="here"{% endif %}>Pictures</a>
+  </nav>
+</header>

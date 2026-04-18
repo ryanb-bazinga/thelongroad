@@ -1,0 +1,29 @@
+# -----------------------------------------------------------------------------
+# The Long Road - Jekyll site configuration
+# -----------------------------------------------------------------------------
+
+# Basic info (change these anytime)
+title: The Long Road
+description: A personal blog by Ryan Bicker.
+author: Ryan Bicker
+email: thelongroad.ryan@gmail.com
+url: "https://ryanbicker.com"
+
+# Build settings
+markdown: kramdown
+permalink: /:slug/
+timezone: America/Los_Angeles
+
+# Plugins (loaded automatically by GitHub Pages)
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Files and folders excluded from the built site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .bundle
+  - .sass-cache
